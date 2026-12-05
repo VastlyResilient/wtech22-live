@@ -1,0 +1,645 @@
+{
+ "van-rear": {
+  "w": 659,
+  "h": 457,
+  "sizes": [
+   480,
+   659
+  ],
+  "alt": "A wtech22 Heating & Cooling Ford Transit van with the company lettering",
+  "kind": "van"
+ },
+ "vans-driveway": {
+  "w": 1152,
+  "h": 864,
+  "sizes": [
+   480,
+   800,
+   1152
+  ],
+  "alt": "Two wtech22 vans and new equipment on pallets in a customer driveway (photo retouched for light and detail)",
+  "kind": "van"
+ },
+ "van-front": {
+  "w": 800,
+  "h": 800,
+  "sizes": [
+   480,
+   800
+  ],
+  "alt": "A wtech22 van parked outside a home",
+  "kind": "van"
+ },
+ "hp-install": {
+  "w": 768,
+  "h": 1024,
+  "sizes": [
+   480,
+   768
+  ],
+  "alt": "A new Mitsubishi heat pump outdoor unit on a white stand beside a gray clapboard house",
+  "kind": "heat-pump"
+ },
+ "hp-pair": {
+  "w": 1152,
+  "h": 864,
+  "sizes": [
+   480,
+   800,
+   1152
+  ],
+  "alt": "Two new Mitsubishi heat pump outdoor units on stands (photo retouched for light and detail)",
+  "kind": "heat-pump"
+ },
+ "hp-pair-2": {
+  "w": 1024,
+  "h": 768,
+  "sizes": [
+   480,
+   800,
+   1024
+  ],
+  "alt": "A matched pair of Mitsubishi heat pump condensers",
+  "kind": "heat-pump"
+ },
+ "hp-side": {
+  "w": 1024,
+  "h": 768,
+  "sizes": [
+   480,
+   800,
+   1024
+  ],
+  "alt": "Mitsubishi heat pump units installed side by side",
+  "kind": "heat-pump"
+ },
+ "hp-large": {
+  "w": 768,
+  "h": 1024,
+  "sizes": [
+   480,
+   768
+  ],
+  "alt": "A large Mitsubishi heat pump condenser on a stand",
+  "kind": "heat-pump"
+ },
+ "hp-wall": {
+  "w": 768,
+  "h": 1024,
+  "sizes": [
+   480,
+   768
+  ],
+  "alt": "A heat pump outdoor unit against a gray clapboard wall",
+  "kind": "heat-pump"
+ },
+ "hp-amstd": {
+  "w": 768,
+  "h": 1024,
+  "sizes": [
+   480,
+   768
+  ],
+  "alt": "An American Standard heat pump on a stand and pad",
+  "kind": "heat-pump"
+ },
+ "hp-snow": {
+  "w": 768,
+  "h": 1024,
+  "sizes": [
+   480,
+   768
+  ],
+  "alt": "Two heat pump units beside a brick chimney in winter",
+  "kind": "heat-pump"
+ },
+ "hp-shrubs": {
+  "w": 768,
+  "h": 1024,
+  "sizes": [
+   480,
+   768
+  ],
+  "alt": "A heat pump tucked between evergreen shrubs",
+  "kind": "heat-pump"
+ },
+ "hp-gable": {
+  "w": 768,
+  "h": 1024,
+  "sizes": [
+   480,
+   768
+  ],
+  "alt": "A heat pump below the gable of a gray house",
+  "kind": "heat-pump"
+ },
+ "hp-small": {
+  "w": 600,
+  "h": 800,
+  "sizes": [
+   480,
+   600
+  ],
+  "alt": "A compact Mitsubishi heat pump outdoor unit on a stand",
+  "kind": "heat-pump"
+ },
+ "hp-yard": {
+  "w": 600,
+  "h": 800,
+  "sizes": [
+   480,
+   600
+  ],
+  "alt": "A new outdoor unit with a white line-set cover up the wall",
+  "kind": "heat-pump"
+ },
+ "hp-brick": {
+  "w": 382,
+  "h": 510,
+  "sizes": [
+   382
+  ],
+  "alt": "A Mitsubishi heat pump beside a brick house",
+  "kind": "heat-pump"
+ },
+ "hp-two": {
+  "w": 768,
+  "h": 1024,
+  "sizes": [
+   480,
+   768
+  ],
+  "alt": "Two Mitsubishi outdoor units of different sizes",
+  "kind": "heat-pump"
+ },
+ "minisplit-head": {
+  "w": 800,
+  "h": 800,
+  "sizes": [
+   480,
+   800
+  ],
+  "alt": "A ductless mini-split head mounted high on a wall",
+  "kind": "mini-split"
+ },
+ "minisplit-cab": {
+  "w": 1024,
+  "h": 768,
+  "sizes": [
+   480,
+   800,
+   1024
+  ],
+  "alt": "A ductless indoor unit fitted into a built-in cabinet",
+  "kind": "mini-split"
+ },
+ "attic-handler": {
+  "w": 1920,
+  "h": 1440,
+  "sizes": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "alt": "A Mitsubishi Hyper-Heat air handler installed in an attic",
+  "kind": "air-handler"
+ },
+ "attic-ducts": {
+  "w": 1024,
+  "h": 768,
+  "sizes": [
+   480,
+   800,
+   1024
+  ],
+  "alt": "An air handler with new insulated ductwork in a stone basement",
+  "kind": "air-handler"
+ },
+ "handler-a": {
+  "w": 768,
+  "h": 1024,
+  "sizes": [
+   480,
+   768
+  ],
+  "alt": "A new air handler in a basement",
+  "kind": "air-handler"
+ },
+ "handler-b": {
+  "w": 768,
+  "h": 1024,
+  "sizes": [
+   480,
+   768
+  ],
+  "alt": "A vertical air handler with insulated duct connections",
+  "kind": "air-handler"
+ },
+ "handler-c": {
+  "w": 768,
+  "h": 1024,
+  "sizes": [
+   480,
+   768
+  ],
+  "alt": "An air handler and branch box with the wtech22 sticker",
+  "kind": "air-handler"
+ },
+ "branch-box": {
+  "w": 768,
+  "h": 1024,
+  "sizes": [
+   480,
+   768
+  ],
+  "alt": "A multi-zone branch box wired on a wall",
+  "kind": "mini-split"
+ },
+ "branch-box-2": {
+  "w": 768,
+  "h": 1024,
+  "sizes": [
+   480,
+   768
+  ],
+  "alt": "A branch box with neatly run refrigerant lines",
+  "kind": "mini-split"
+ },
+ "boiler-room": {
+  "w": 1024,
+  "h": 768,
+  "sizes": [
+   480,
+   800,
+   1024
+  ],
+  "alt": "A wall-hung boiler with new piping and an indirect water heater",
+  "kind": "boiler"
+ },
+ "boiler-oil": {
+  "w": 800,
+  "h": 800,
+  "sizes": [
+   480,
+   800
+  ],
+  "alt": "An oil boiler replacement",
+  "kind": "boiler"
+ },
+ "boiler-ibc": {
+  "w": 800,
+  "h": 800,
+  "sizes": [
+   480,
+   800
+  ],
+  "alt": "An IBC wall-hung boiler",
+  "kind": "boiler"
+ },
+ "boiler-gas": {
+  "w": 800,
+  "h": 800,
+  "sizes": [
+   480,
+   800
+  ],
+  "alt": "A boiler installation",
+  "kind": "boiler"
+ },
+ "boiler-new": {
+  "w": 640,
+  "h": 853,
+  "sizes": [
+   480,
+   640
+  ],
+  "alt": "A new boiler installation in a basement",
+  "kind": "boiler"
+ },
+ "furnace-goodman": {
+  "w": 640,
+  "h": 853,
+  "sizes": [
+   480,
+   640
+  ],
+  "alt": "A Goodman furnace installed in a utility room",
+  "kind": "furnace"
+ },
+ "furnace-new": {
+  "w": 900,
+  "h": 508,
+  "sizes": [
+   480,
+   800,
+   900
+  ],
+  "alt": "A new furnace with fresh duct connections",
+  "kind": "furnace"
+ },
+ "furnace-oil-hp": {
+  "w": 800,
+  "h": 800,
+  "sizes": [
+   480,
+   800
+  ],
+  "alt": "An oil furnace paired with a heat pump",
+  "kind": "furnace"
+ },
+ "water-heater": {
+  "w": 900,
+  "h": 550,
+  "sizes": [
+   480,
+   800,
+   900
+  ],
+  "alt": "A new electric water heater",
+  "kind": "water-heater"
+ },
+ "rooftop": {
+  "w": 900,
+  "h": 600,
+  "sizes": [
+   480,
+   800,
+   900
+  ],
+  "alt": "Commercial rooftop units",
+  "kind": "commercial"
+ },
+ "commercial-1": {
+  "w": 800,
+  "h": 800,
+  "sizes": [
+   480,
+   800
+  ],
+  "alt": "A wtech22 technician at a commercial mechanical room",
+  "kind": "commercial"
+ },
+ "commercial-2": {
+  "w": 800,
+  "h": 800,
+  "sizes": [
+   480,
+   800
+  ],
+  "alt": "A wtech22 technician servicing commercial equipment",
+  "kind": "commercial"
+ },
+ "commercial-3": {
+  "w": 800,
+  "h": 800,
+  "sizes": [
+   480,
+   800
+  ],
+  "alt": "A wtech22 crew member with a service van at a commercial site",
+  "kind": "commercial"
+ },
+ "commercial-4": {
+  "w": 768,
+  "h": 1024,
+  "sizes": [
+   480,
+   768
+  ],
+  "alt": "Equipment delivered to a commercial building site",
+  "kind": "commercial"
+ },
+ "rooftop-2": {
+  "w": 800,
+  "h": 800,
+  "sizes": [
+   480,
+   800
+  ],
+  "alt": "Rooftop equipment",
+  "kind": "commercial"
+ },
+ "ducts-newtown": {
+  "w": 800,
+  "h": 800,
+  "sizes": [
+   480,
+   800
+  ],
+  "alt": "New ductwork in a Newtown home",
+  "kind": "ductwork"
+ },
+ "ducts-newcon": {
+  "w": 800,
+  "h": 800,
+  "sizes": [
+   480,
+   800
+  ],
+  "alt": "Ductwork for new construction in Newtown",
+  "kind": "ductwork"
+ },
+ "mini-split-1": {
+  "w": 800,
+  "h": 800,
+  "sizes": [
+   480,
+   800
+  ],
+  "alt": "A mini-split installation",
+  "kind": "mini-split"
+ },
+ "mini-split-2": {
+  "w": 800,
+  "h": 800,
+  "sizes": [
+   480,
+   800
+  ],
+  "alt": "A mini-split outdoor unit",
+  "kind": "mini-split"
+ },
+ "mini-split-3": {
+  "w": 800,
+  "h": 800,
+  "sizes": [
+   480,
+   800
+  ],
+  "alt": "A mini-split outdoor unit on a stand",
+  "kind": "mini-split"
+ },
+ "condensers": {
+  "w": 800,
+  "h": 800,
+  "sizes": [
+   480,
+   800
+  ],
+  "alt": "A pair of new condensers",
+  "kind": "heat-pump"
+ },
+ "oil-tank": {
+  "w": 900,
+  "h": 550,
+  "sizes": [
+   480,
+   800,
+   900
+  ],
+  "alt": "An indoor oil tank installation",
+  "kind": "oil-tank"
+ },
+ "gauges": {
+  "w": 640,
+  "h": 360,
+  "sizes": [
+   480,
+   640
+  ],
+  "alt": "Refrigerant gauges connected to an outdoor unit",
+  "kind": "maintenance"
+ },
+ "maint": {
+  "w": 900,
+  "h": 508,
+  "sizes": [
+   480,
+   800,
+   900
+  ],
+  "alt": "A technician checking a ductless heat pump",
+  "kind": "maintenance"
+ },
+ "hero-van": {
+  "w": 1344,
+  "h": 756,
+  "sizes": [
+   480,
+   800,
+   1280,
+   1344
+  ],
+  "alt": "Illustration: a wtech22 Heating & Cooling van parked beside a gray colonial with a new heat pump at golden hour",
+  "kind": "flow"
+ },
+ "hero-van-p": {
+  "w": 756,
+  "h": 1344,
+  "sizes": [
+   480,
+   756
+  ],
+  "alt": "Illustration: a wtech22 Heating & Cooling van parked beside a gray colonial with a new heat pump at golden hour",
+  "kind": "flow"
+ },
+ "film-start": {
+  "w": 1344,
+  "h": 756,
+  "sizes": [
+   480,
+   800,
+   1280,
+   1344
+  ],
+  "alt": "Illustration: the gable of a gray clapboard colonial under autumn maples",
+  "kind": "flow"
+ },
+ "film-end": {
+  "w": 1344,
+  "h": 756,
+  "sizes": [
+   480,
+   800,
+   1280,
+   1344
+  ],
+  "alt": "Illustration: a new Mitsubishi heat pump on a white stand beside gray clapboard siding",
+  "kind": "flow"
+ },
+ "blog-oil-to-heat-pump-connecticut": {
+  "w": 4800,
+  "h": 3584,
+  "sizes": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "alt": "A heat pump outdoor unit on a wall bracket beside a white clapboard house after light snow (illustration)",
+  "kind": "blog"
+ },
+ "blog-ct-green-bank-heat-pump-loan": {
+  "w": 4800,
+  "h": 3584,
+  "sizes": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "alt": "An estimate sheet, calculator and coffee on a kitchen table, a heat pump visible through the window (illustration)",
+  "kind": "blog"
+ },
+ "blog-no-heat-safe-checks": {
+  "w": 4800,
+  "h": 3584,
+  "sizes": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "alt": "A dial thermostat on a hallway wall on a winter evening, with a new furnace filter and a flashlight below (illustration)",
+  "kind": "blog"
+ },
+ "blog-furnace-boiler-or-heat-pump": {
+  "w": 4800,
+  "h": 3584,
+  "sizes": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "alt": "A cast-iron radiator under a window with a ductless mini-split head mounted above (illustration)",
+  "kind": "blog"
+ },
+ "blog-what-a-tune-up-covers": {
+  "w": 4800,
+  "h": 3584,
+  "sizes": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "alt": "A tidy basement furnace room with a technician tool bag, manifold gauges and a work light (illustration)",
+  "kind": "blog"
+ },
+ "footer-scene": {
+  "w": 6336,
+  "h": 2688,
+  "sizes": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "alt": "Stone letters spelling wtech22 in a flowering meadow beside a heat pump (illustration)",
+  "kind": "footer"
+ },
+ "footer-skyline": {
+  "w": 6336,
+  "h": 2688,
+  "sizes": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "alt": "Fairfield, Connecticut waterfront with the Old Town Hall, church steeples and Penfield Reef Lighthouse (illustration)",
+  "kind": "footer"
+ }
+}
