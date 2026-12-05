@@ -52,8 +52,7 @@ main{position:relative;z-index:1;overflow-x:clip}
 .menu .mb{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:18px}.menu .mb .btn{justify-content:center;border-color:var(--ink)}
 body.mopen .menu{opacity:1;pointer-events:auto}body.mopen .menu .sheet{transform:none}
 body.mopen .kebab span:nth-child(1){transform:translateX(7px)}body.mopen .kebab span:nth-child(3){transform:translateX(-7px)}
-.cursor{position:fixed;left:0;top:0;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:#fff;z-index:60;pointer-events:none;opacity:0;mix-blend-mode:difference;transition:opacity .3s}
-.cursor.on{opacity:.95}
+.cursor{display:none}
 
 /* ---------- hero (full-bleed film, stats top-right, headline + actions bottom-left) ---------- */
 .hero{position:relative;height:100vh;height:100svh;min-height:640px;padding:120px var(--pad) 40px;display:flex;color:#fff;overflow:hidden}

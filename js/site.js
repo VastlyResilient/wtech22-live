@@ -274,14 +274,7 @@
     onView(first, v => { past = !v; upd(); }, { rootMargin: '-80px 0px 0px 0px' });
     [foot, $('.cta .ctext')].filter(Boolean).forEach(el => onView(el, v => { v ? busy.add(el) : busy.delete(el); upd(); }, { rootMargin: '0px 0px -10% 0px' })); }
 
-  /* ---------- cursor dot (fine pointers only; runs only while the pointer moves) ---------- */
-  const cur = $('#cursor');
-  if (cur && matchMedia('(hover:hover) and (pointer:fine)').matches && !reduce) {
-    let cx = 0, cy = 0, tx = 0, ty = 0, on = false;
-    const step = () => { cx += (tx - cx) * .25; cy += (ty - cy) * .25; cur.style.transform = `translate(${cx}px,${cy}px)`; if (Math.abs(tx - cx) + Math.abs(ty - cy) > .3) requestAnimationFrame(step); else on = false; };
-    addEventListener('pointermove', e => { tx = e.clientX; ty = e.clientY; cur.classList.add('on'); if (!on) { on = true; requestAnimationFrame(step); } }, { passive: true });
-    d.addEventListener('pointerleave', () => cur.classList.remove('on'));
-  }
+  /* (the dot that followed the pointer was removed on Dec 5, 2026: it trails by design, and the owner read that as a slow mouse) */
 
   /* ---------- gallery filter ---------- */
   /* ---------- blog: topic filter and "On this page" highlight ---------- */
