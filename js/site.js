@@ -296,6 +296,9 @@
 
   /* ---------- service-area map: plays once when 45% in view (runs with Reduce Motion too) ---------- */
   const amap = document.querySelector('.amap');
+  // speed pass, Dec 6 (b): the four "why choose us" card photos (and the project photos right after them) load a couple of screens early, so a card never opens before its photo exists.
+  { const w = document.querySelector('#why'); if (w && 'IntersectionObserver' in window) { const pre = new IntersectionObserver(es => { if (!es[0].isIntersecting) return; pre.disconnect();
+    [...w.querySelectorAll('.wcard img'), ...document.querySelectorAll('#projects img')].forEach(i => { i.loading = 'eager'; if (i.decode) i.decode().catch(() => {}); }); }, { rootMargin: '2000px 0px' }); pre.observe(w); } }
   // speed pass, Dec 6: the two large map photos are fetched and decoded a couple of screens early (off the main thread),
   // so they are ready pixels by the time the map scrolls in instead of decoding mid-scroll. Same images, same animation.
   if (amap && 'IntersectionObserver' in window) { const pre = new IntersectionObserver(es => { if (!es[0].isIntersecting) return; pre.disconnect();

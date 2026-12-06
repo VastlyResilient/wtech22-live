@@ -166,11 +166,13 @@ body.mopen .kebab span:nth-child(1){transform:translateX(7px)}body.mopen .kebab 
 .wcard .l2{height:1px;margin:12px 0 14px;background:linear-gradient(90deg,var(--navy),rgba(5,58,100,.1));position:relative;z-index:2;transition:background .5s}
 .wcard h3{font:400 28px/36.4px Geist,sans-serif;letter-spacing:-.56px;text-transform:capitalize;color:var(--blue);position:relative;z-index:2;transition:color .5s}
 .wcard p{font:400 16px/22.4px Inter,sans-serif;letter-spacing:-.16px;color:var(--navy);width:348px;position:relative;z-index:2;transition:color .5s}
-.wcard .img{position:absolute;right:20px;bottom:20px;width:90px;height:60px;border-radius:4px;overflow:hidden;background:var(--ink);z-index:1;
-  transition:right .75s cubic-bezier(.3,1.15,.4,1),bottom .75s cubic-bezier(.3,1.15,.4,1),width .75s cubic-bezier(.3,1.15,.4,1),height .75s cubic-bezier(.3,1.15,.4,1),border-radius .75s}
-.wcard .img img{width:100%;height:100%;object-fit:cover;transform:scale(1.25);transition:transform 1.2s var(--ease-out)}
+/* speed pass, Dec 6: the photo window used to grow by animating right/bottom/width/height, which re-laid-out the page every frame (layout shift = the 'shake').
+   It now sits at its open size and a clip-path window grows from the same 90x60 corner box with the same curve; the photo is scaled to fit that box. Same look, compositor-friendly. */
+.wcard .img{position:absolute;right:-10px;bottom:-10px;width:calc(100% + 20px);height:calc(100% + 20px);overflow:hidden;background:var(--ink);z-index:1;--s:.216;
+  clip-path:inset(calc(100% - 90px) 30px 30px calc(100% - 120px) round 4px);transition:clip-path .75s cubic-bezier(.3,1.15,.4,1)}
+.wcard .img img{width:100%;height:100%;object-fit:cover;transform:translate(calc(50% - 75px),calc(50% - 60px)) scale(var(--s));transition:transform .75s cubic-bezier(.3,1.15,.4,1)}
 .wcard .img::after{content:"";position:absolute;inset:0;background:var(--ink);opacity:.1;transition:opacity .75s}
-.wcard.on .img{right:-10px;bottom:-10px;width:calc(100% + 20px);height:calc(100% + 20px);border-radius:8px}
+.wcard.on .img{clip-path:inset(0 round 8px)}
 .wcard.on .img img{transform:none}
 .wcard.on .img::after{opacity:.5}
 .wcard.on .tag,.wcard.on h3{color:#fff}
@@ -413,6 +415,7 @@ body.mopen .kebab span:nth-child(1){transform:translateX(7px)}body.mopen .kebab 
   .why-sticky{top:96px;gap:36px}
   .track{gap:16px;width:1248px} /* 4 × 300 + 3 × 16; WebKit sizes max-content from the cards' text, not their flex-basis */
   .wcard{flex:0 0 300px;height:420px;padding:24px}
+  .wcard .img{--s:.351}
   .wcard p{width:auto}
   .proj .pgrid{grid-template-columns:1fr;margin-top:40px}.proj .im{height:300px}
   .post{grid-template-columns:1fr}.post .im{height:200px}
