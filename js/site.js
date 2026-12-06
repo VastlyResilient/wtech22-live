@@ -92,7 +92,8 @@
   if (gEl) {
     once([gEl], 'in', { threshold: .2 });
     const cv = gEl.querySelector('canvas'); let globe = null, iv = 0, t0 = 0;
-    const build = async () => {
+    let building = null; const build = () => building || (building = make()); // one build, however many callers
+    const make = async () => {
       if (globe || !cv) return;
       try { const { default: createGlobe } = await import('https://cdn.jsdelivr.net/npm/cobe@0.6.3/+esm');
         const size = cv.offsetWidth, dpr = Math.min(2, devicePixelRatio || 1);
@@ -104,6 +105,9 @@
       } catch (e) { gEl.classList.add('nogl'); }
     };
     // cobe draws on its own rAF; pause it off screen so idle frames stay at zero
+    // speed pass, Dec 6: the globe (WebGL set-up, about 40 ms of work) is built while the browser is idle a screen or two before it arrives,
+    // so that work no longer lands in the middle of a scroll. It still starts drawing only when it comes on screen.
+    { const pre = new IntersectionObserver(es => { if (!es[0].isIntersecting) return; pre.disconnect(); (window.requestIdleCallback || (f => setTimeout(f, 1)))(() => build(), { timeout: 600 }); }, { rootMargin: '1600px 0px' }); pre.observe(gEl); }
     onView(gEl, async on => { clearInterval(iv); if (on) { await build(); t0 = t0 || performance.now(); if (globe && globe.toggle) { globe.toggle(true); if (!reduce) iv = setInterval(() => globe.toggle(true), 1000 / 30); } } else { globe && globe.toggle && globe.toggle(false); } }, { rootMargin: '100px 0px' });
   }
 
@@ -292,6 +296,10 @@
 
   /* ---------- service-area map: plays once when 45% in view (runs with Reduce Motion too) ---------- */
   const amap = document.querySelector('.amap');
+  // speed pass, Dec 6: the two large map photos are fetched and decoded a couple of screens early (off the main thread),
+  // so they are ready pixels by the time the map scrolls in instead of decoding mid-scroll. Same images, same animation.
+  if (amap && 'IntersectionObserver' in window) { const pre = new IntersectionObserver(es => { if (!es[0].isIntersecting) return; pre.disconnect();
+    amap.querySelectorAll('img').forEach(i => { i.loading = 'eager'; if (i.decode) i.decode().catch(() => {}); }); }, { rootMargin: '2000px 0px' }); pre.observe(amap); }
   if (amap && amap.animate) { amap.classList.add('amap-wait'); const EASE = 'cubic-bezier(.16,1,.3,1)', o = { easing: EASE, fill: 'backwards' };
     const play = () => { amap.classList.add('on');
       amap.querySelectorAll('img').forEach(i => i.animate([{ transform: 'scale(1.08)' }, { transform: 'none' }], { ...o, duration: 2600 }));
