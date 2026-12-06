@@ -9,7 +9,7 @@
 (function () {
   var S;
   try { S = window.sessionStorage; S.setItem('wt_probe', '1'); S.removeItem('wt_probe'); } catch (e) { return; }
-  var HP = 'wt_hp', START = 'wt_bk_start', OK = 'wt_bk_ok', HOURS3 = 3 * 3600e3, MIN10 = 10 * 60e3;
+  var HP = 'wt_hp', START = 'wt_bk_start', OK = 'wt_bk_ok', CALL = 'wt_call', HOURS3 = 3 * 3600e3, MIN10 = 10 * 60e3, MIN30 = 30 * 60e3;
   var HCP = /^https:\/\/([a-z0-9-]+\.)*housecallpro\.com$/;
   var PAGE = function (name) { return new RegExp('^(/wtech22-housecall-pro)?/' + name + '/?$'); };
   var clean = function (p) { return String(p).replace(/index\.html$/, ''); };
@@ -38,6 +38,16 @@
     if (u.origin === location.origin && PAGE('booking-confirmed').test(clean(u.pathname))) S.setItem(OK, String(Date.now()));
   });
 
+  // A tap on a phone number is reported as its own event ("phone_call_tapped"), separate from the heat pump estimate lead,
+  // and at most once per half hour in a tab, so tapping the number twice is still one call.
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href^="tel:"]') : null;
+    if (!a || typeof window.oaiq !== 'function') return;
+    var t = Date.now();
+    if (num(CALL) && t - num(CALL) < MIN30) return;
+    S.setItem(CALL, String(t));
+    window.oaiq('measure', 'custom', { type: 'custom' }, { custom_event_name: 'phone_call_tapped' });
+  }, true);
   if (!onConfirm) { S.removeItem(OK); return; } // a "confirmed" marker is only ever valid on the very next page
 
   // 4. On the confirmation page: send the lead once, only for a booking Housecall Pro just confirmed.
