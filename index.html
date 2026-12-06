@@ -13,12 +13,18 @@
 <link rel="icon" href="/img/favicon.png"><link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <link rel="preload" href="/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="/img/m/hero-van-p-756.webp" media="(max-aspect-ratio: 4/5)" fetchpriority="high">
-<link rel="preload" as="image" href="/img/m/hero-van-1344.webp" media="not all and (max-aspect-ratio: 4/5)" fetchpriority="high">
+<link rel="preload" as="image" href="/img/m/hero-van-p-756-b.webp" media="(max-aspect-ratio: 4/5)" fetchpriority="high">
+<link rel="preload" as="image" href="/img/m/hero-van-1344-b.webp" media="not all and (max-aspect-ratio: 4/5)" fetchpriority="high">
 <link rel="preconnect" href="https://wtech22-assistant-production.up.railway.app" crossorigin>
 <link rel="preconnect" href="https://online-booking.housecallpro.com">
 <link rel="stylesheet" href="/css/fonts.css">
 <link rel="stylesheet" href="/css/site.css">
+<style>
+/* Speed, Dec 5 2026: the "-b" video and poster files already contain the 1.15 colour boost, and the bottom fade is drawn as an overlay of the
+   same strength, so the picture is the same but the browser no longer filters and masks the video on every frame. */
+.hero-bg .vid.vb{filter:none;-webkit-mask:none;mask:none}
+.hero-bg .vid.vb::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(#0a0a0a00 53%,#0a0a0a99 83.921%,#0a0a0a54 100%)}
+</style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"HVACBusiness","name":"wtech22 Heating and Cooling","legalName":"WTECH22, LLC","url":"https://www.wtech22.com","telephone":"+1-475-422-4628","email":"wsanchez@wtech22.com","foundingDate":"2012","image":"https://www.wtech22.com/img/logo-stack.png","address":{"@type":"PostalAddress","streetAddress":"18 Botsford Pl","addressLocality":"Trumbull","addressRegion":"CT","postalCode":"06611","addressCountry":"US"},"areaServed":["Trumbull, CT","Bridgeport, CT","Stamford, CT","Shelton, CT","Greenwich, CT","Wilton, CT","Fairfield, CT","Norwalk, CT","New Canaan, CT","Monroe, CT","Westport, CT","Milford, CT","Darien, CT","Bethel, CT","Southport, CT","Stratford, CT","Newtown, CT","Ridgefield, CT","Waterbury, CT","Westbrook, CT"],"sameAs":["https://www.facebook.com/wilson.wtech22","https://www.tiktok.com/@wtech22_heatingandcool"]}</script>
 <script src="/js/site.js" defer></script>
 <script src="/js/assist.js" defer></script>
@@ -51,7 +57,7 @@
 </div></div>
 <main id="main">
 <section class="hero" aria-label="wtech22 Heating and Cooling">
-  <div class="hero-bg"><div class="vid"><video muted loop playsinline preload="auto" data-src="/video/hero-169.mp4" data-src-m="/video/hero-916.mp4" data-poster="/img/m/hero-van-1344.webp" data-poster-m="/img/m/hero-van-p-756.webp" aria-hidden="true"></video></div><div class="shade"></div></div>
+  <div class="hero-bg"><div class="vid vb"><video muted loop playsinline preload="auto" data-src="/video/hero-169-b.mp4" data-src-m="/video/hero-916-b.mp4" data-poster="/img/m/hero-van-1344-b.webp" data-poster-m="/img/m/hero-van-p-756-b.webp" aria-hidden="true"></video></div><div class="shade"></div></div>
   <div class="hero-in">
     <div class="stats rise" role="group" aria-label="Quick facts"><div class="stat cur"><div class="ln"></div><p>Serving Fairfield County</p><div class="v"><span>Since 2012</span><div class="dots"><b class="on"></b><b></b><b></b></div></div></div><div class="stat"><div class="ln"></div><p>CT S-1 Unlimited License</p><div class="v"><span>S1-0403521</span><div class="dots"><b class="on"></b><b class="on"></b><b></b></div></div></div><div class="stat"><div class="ln"></div><p>BBB, accredited since 2021</p><div class="v"><span>A+ Rated</span><div class="dots"><b class="on"></b><b class="on"></b><b class="on"></b></div></div></div></div>
     <div>
