@@ -1,0 +1,35 @@
+/* Blog pages: the parts added for posts Wilson publishes from his dashboard.
+   Kept apart from site.css so the dashboard can add this one file to the website without touching anything else. */
+.np-new{display:inline-block;margin-left:12px;padding:3px 7px 2px;background:var(--np-red);color:#fff;font:700 10.5px/14px Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;vertical-align:1px}
+.np-grid:not(.filtered) .np-extra{display:none}
+.np-grid.filtered~.np-index{display:none}
+.np-index{margin-top:26px;border-top:3px double var(--np-rule)}
+.np-idx{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.np-idx-col{padding:16px 20px 6px;border-right:1px solid var(--np-rule)}
+.np-idx-col:first-child{padding-left:0}
+.np-idx-col:last-child{border-right:0;padding-right:0}
+.np-idx-col h3{display:flex;justify-content:space-between;align-items:baseline;margin:0 0 6px;padding-bottom:8px;border-bottom:1px solid var(--np-rule)}
+.np-idx-col h3 em{font:italic 400 13px/1 "Libre Caslon Text",Georgia,serif;color:var(--np-mute)}
+.np-idx-col ul{list-style:none;margin:0;padding:0}
+.np-idx-col li{padding:10px 0;border-bottom:1px dotted var(--np-soft)}
+.np-idx-col li:last-child{border-bottom:0}
+.np-idx-col li a{display:block;font:400 16px/22px "Libre Caslon Text",Georgia,serif;color:var(--np-ink);text-decoration:none}
+.np-idx-col li a:hover{text-decoration:underline;text-underline-offset:3px}
+.np-idx-col li span{font:italic 400 12.5px/18px "Libre Caslon Text",Georgia,serif;color:var(--np-mute)}
+/* photos inside a post */
+.npost .np-copy figure{margin:30px 0}
+.npost .np-copy figure picture,.npost .np-copy figure img{display:block;width:100%;height:auto}
+.npost .np-copy figure img{background:#ddd}
+.npost .np-copy figcaption{margin-top:8px;padding-bottom:8px;border-bottom:1px solid var(--np-soft);font:italic 400 14px/21px "Libre Caslon Text",Georgia,serif;color:var(--np-mute)}
+@media (max-width:1099.98px){
+  .np-idx{grid-template-columns:1fr 1fr}
+  .np-idx-col:nth-child(2n){border-right:0;padding-right:0}
+  .np-idx-col:nth-child(2n+1){padding-left:0}
+  .np-idx-col:nth-child(n+3){border-top:1px solid var(--np-rule)}
+}
+@media (max-width:809.98px){
+  .np-idx{grid-template-columns:1fr}
+  .np-idx-col,.np-idx-col:nth-child(n){padding:14px 0 4px;border-right:0;border-top:0;border-bottom:1px solid var(--np-rule)}
+  .np-idx-col:last-child{border-bottom:0}
+  .np-new{margin-left:8px}
+}
