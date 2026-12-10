@@ -57,5 +57,6 @@
   var confirmed = (ok && now - ok < MIN10) || (HCP.test(ref) && st && now - st < HOURS3);
   var nav = window.performance && performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
   if (nav && nav.type !== 'navigate') confirmed = false;
+  window.wtBookingConfirmed = !!confirmed; // read by the Google Ads lead on /booking-confirmed/ (any service)
   if (confirmed && hp && now - hp < HOURS3 && typeof window.oaiq === 'function') window.oaiq('measure', 'lead_created', { type: 'customer_action' });
 })();
