@@ -62,3 +62,20 @@
 .ec3 .btn.line{color:#fff;border-color:rgba(255,255,255,.55)}
 @media (max-width:1100px){.ec3-card{padding:44px 40px;gap:40px}.ec3-n{font-size:44px}}
 @media (max-width:809px){.ec3{padding:6px 20px 36px}.ec3-card{grid-template-columns:1fr;padding:34px 24px 28px;gap:26px}.ec3-lw{max-width:300px}.ec3-n{font-size:34px;letter-spacing:-1px}.ec3-stats{gap:18px}.ec3-ring{width:110px;height:110px;margin:-55px 0 0 -55px}.ec3-glow{width:180px;height:180px;margin:-90px 0 0 -90px}}
+
+/* ---- 1. Bottom-bar mark: a small badge set into the copyright bar, beside "Veteran-owned · BBB A+" ---- */
+.efa-wrap{display:inline-flex;align-items:center;gap:14px;flex-wrap:wrap}
+.efa{position:relative;display:inline-block;width:132px;line-height:0;text-decoration:none}
+.efa .ec-logo{clip-path:inset(0 100% 0 0)}
+.efa.go .ec-logo{animation:efWipeR 1.1s cubic-bezier(.65,0,.3,1) .1s both}
+.efa-scan{position:absolute;inset:-14% 0;pointer-events:none;opacity:0}
+.efa-scan::after{content:"";position:absolute;top:0;bottom:0;left:0;width:1.5px;background:var(--blue);box-shadow:0 0 10px 2px rgba(0,127,228,.4)}
+.efa.go .efa-scan{animation:efScan 1.1s cubic-bezier(.65,0,.3,1) .1s both}
+.efa-sep{width:1px;height:22px;background:rgba(60,50,30,.18);transform:scaleY(0)}
+.efa.go + .efa-sep{animation:efGrowY .6s cubic-bezier(.65,0,.3,1) .9s both}
+@keyframes efWipeR{to{clip-path:inset(0 0 0 0)}}
+@keyframes efScan{0%{opacity:0;transform:translateX(0)}8%{opacity:1}88%{opacity:1}100%{opacity:0;transform:translateX(132px)}}
+@keyframes efGrowY{to{transform:scaleY(1)}}
+@media (max-width:1099.98px){.efa-wrap{margin-top:10px;gap:12px}.efa{width:124px}.efa-sep{display:none}}
+.fv-bar:has(.efa-wrap){align-items:center}
+@media (max-width:1099.98px){.fv-bar:has(.efa-wrap){align-items:flex-start}}
