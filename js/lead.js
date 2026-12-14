@@ -58,5 +58,7 @@
   var nav = window.performance && performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
   if (nav && nav.type !== 'navigate') confirmed = false;
   window.wtBookingConfirmed = !!confirmed; // read by the Google Ads lead on /booking-confirmed/ (any service)
+  // ChatGPT Ads "Booking Confirmed": any booking Housecall Pro just confirmed, whatever the service (custom event).
+  if (confirmed && typeof window.oaiq === 'function') window.oaiq('measure', 'custom', { type: 'custom' }, { custom_event_name: 'booking_confirmed' });
   if (confirmed && hp && now - hp < HOURS3 && typeof window.oaiq === 'function') window.oaiq('measure', 'lead_created', { type: 'customer_action' });
 })();
