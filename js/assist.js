@@ -48,8 +48,10 @@
     out.classList.remove('typing'); out.innerHTML = fmt(got); msgs.push({ role: 'assistant', content: got }); save();
     busy = false; form.classList.remove('busy'); log.scrollTop = log.scrollHeight;
   }
-  form.addEventListener('submit', e => { e.preventDefault(); const t = q.value; q.value = ''; grow(); ask(t); });
-  q.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); form.requestSubmit(); } });
+  function askQuestion(e) { e.preventDefault(); const t = q.value; q.value = ''; grow(); ask(t); }
+  if (form.tagName === 'FORM') form.addEventListener('submit', askQuestion);
+  else form.querySelector('button').addEventListener('click', askQuestion);
+  q.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) askQuestion(e); });
   const grow = () => { q.style.height = 'auto'; q.style.height = Math.min(q.scrollHeight, 120) + 'px'; }; q.addEventListener('input', grow);
 
   // open the connection to the assistant as soon as someone shows interest, so the first answer doesn't wait for a handshake
