@@ -167,7 +167,11 @@
     var estimateRequest = item.kind === 'estimate';
     var eventId = receiptId();
     var sent = measure(estimateRequest ? 'booking_confirmed' : 'homeowner_contact_submitted', eventId);
-    if (estimateRequest && item.pump === true) measure('lead_created', 'hp-' + eventId);
+    // The validated one-use receipt above is either an accepted estimate
+    // request or an accepted contact from a self-identified homeowner.
+    // One standard lead covers all systems, including heat pumps. The
+    // separate reporting event describes the same request, not a second lead.
+    measure('lead_created', 'lead-' + eventId);
     // Optional callback reference for manual matching. Only this random
     // event prefix is visible, never the click reference or Google receipt.
     var note = document.getElementById('wt-web-reference');
