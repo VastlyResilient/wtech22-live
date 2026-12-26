@@ -1,0 +1,118 @@
+/* Estimate and installed-price choices on the service and contact pages. */
+.wt-start > .in { align-items:center }
+.wt-start > .in > div:first-child { min-width:0; flex:1 }
+.wt-start h1 { font-size:clamp(54px,6vw,84px); letter-spacing:-.045em; text-wrap:balance }
+.wt-start .sub { margin-top:16px; max-width:unset }
+.wt-start .wt-actions { margin-top:16px; gap:10px }
+.wt-actions .btn, .wt-visit .btn { height:auto; min-height:48px; white-space:normal; text-align:center; justify-content:center; padding:10px 18px }
+.wt-start .btn.line { background:var(--navy); color:white; border-color:var(--navy) }
+.wt-start .btn.line:hover { background:var(--teal) }
+.wt-start .meta-row { margin-top:20px; gap:12px 24px }
+.wt-start .thumb { height:clamp(270px,28vw,410px) }
+.wt-start .wt-product { background:linear-gradient(145deg,#fff,#f1f9ff); padding:18px }
+.wt-start .wt-product img { object-fit:contain; object-position:center }
+.wt-ranges { display:flex; flex-wrap:wrap; gap:6px 22px; color:var(--navy) }
+.wt-start p.wt-ranges { margin:10px 0 4px }
+.wt-start p.wt-ranges span { display:grid; font-size:14px }
+.wt-ranges strong { font-weight:600 }
+.wt-start p.wt-ranges strong, .wt-starting, .wt-visit .pbox .wt-starting { font:500 25px/1.25 Geist,sans-serif; letter-spacing:-.035em; color:var(--navy) }
+.wt-terms, .wt-costs p { max-width:52ch; font-size:14px; line-height:1.45; margin-top:6px; color:var(--navy) }
+.wt-guide { display:inline-flex; align-items:center; gap:6px; color:var(--navy); font-weight:500; text-decoration:underline; text-underline-offset:4px; min-height:44px; width:fit-content }
+.wt-visit { scroll-margin-top:88px; padding-top:36px }
+.wt-visit .pricebox { margin-top:28px }
+.wt-visit .pbox { gap:10px }
+.wt-visit .h2 { font-size:clamp(36px,4vw,64px); line-height:1.08; letter-spacing:-.04em }
+.wt-costs { max-width:660px; margin-top:24px; color:var(--navy) }
+.wt-costs h2 { font:500 21px/1.25 Geist,sans-serif; letter-spacing:-.025em; margin-bottom:8px }
+.wt-costs a { display:grid; grid-template-columns:6em 1fr auto; gap:10px; align-items:center; padding:10px 2px; border-top:1px solid #a9c7db; min-height:48px }
+.wt-costs a:hover strong:first-child { text-decoration:underline; text-underline-offset:3px }
+.wt-costs a > strong { font-weight:500 }
+.wt-costs a > span:last-child { font-size:20px }
+.wt-costs .wt-ranges { font-size:14px; gap:3px 16px }
+.wt-costs .wt-ranges > span { white-space:nowrap }
+.wt-costs p { max-width:none; font-size:13px }
+.wt-form { margin:0 0 10px }
+.wt-form .im { min-width:0; min-height:0; position:relative }
+.wt-form .im img { position:absolute; inset:0 }
+/* Leave space below the provider's controls for its floating verification badge.
+   The provider can still increase the frame height when the content grows. */
+#hcp-lead-iframe:not([hidden]) { display:block; min-height:744px; flex:none }
+#wt-request-type { min-width:0; scroll-margin-block:100px }
+.bc-hero .bc-btn, .hpc-hero .hpc-btn, .hpc-actions .hpc-btn { white-space:normal; height:auto; min-height:48px; text-align:center }
+@media (min-width:810px) and (max-width:1099px) {
+  .wt-start .thumb { width:26vw }
+  .wt-start > .in { gap:24px }
+  .wt-start .wt-actions .btn { padding-inline:14px; font-size:15px }
+  .wt-form .fcard { padding:16px }
+}
+@media (max-width:809.98px) {
+  .wt-start { padding-top:100px; padding-bottom:20px }
+  .wt-start > .in > div:first-child { width:100%; flex:auto }
+  .wt-start h1 { font-size:clamp(36px,10.8vw,52px); line-height:1.04 }
+  .wt-start .sub { margin-top:12px; line-height:1.35 }
+  .wt-start .rate { margin-bottom:10px }
+  .wt-start p.wt-ranges { display:grid; grid-template-columns:1fr 1fr; gap:8px }
+  .wt-start p.wt-ranges strong { font-size:clamp(16px,4.7vw,23px); white-space:nowrap }
+  .wt-start .wt-actions { margin-top:8px; gap:8px }
+  .wt-start .wt-actions .btn { flex:1 1 225px; padding-inline:8px }
+  .wt-start .meta-row { margin-top:16px; gap:8px 18px }
+  .wt-start .meta-row div { font-size:13px }
+  .wt-start .thumb { height:230px }
+  .wt-contact .thumb, .wt-form .im { display:none }
+  .wt-contact { padding-bottom:16px }
+  .wt-contact .wt-actions { margin-top:14px }
+  .wt-costs { margin-top:18px }
+  .wt-costs a { padding-block:7px; grid-template-columns:5.75em 1fr auto; font-size:15px; gap:6px }
+  .wt-costs .wt-ranges { font-size:13px }
+  .wt-form .fcard { padding:16px; gap:10px }
+  .wt-form .fcard h2 { font-size:24px; line-height:1.2 }
+  .wt-form { margin-inline:-12px; width:calc(100% + 24px) }
+  #hcp-lead-iframe:not([hidden]) { margin-inline:-12px; width:calc(100% + 24px) !important }
+  .wt-visit { padding-top:14px; scroll-margin-top:78px }
+  .wt-visit .pricebox { margin-top:16px }
+  .wt-visit .h2 { font-size:32px }
+  .wt-visit .pbox { padding:18px; gap:7px }
+  .wt-visit .pbox h3 { font-size:20px; line-height:1.2 }
+  .wt-visit .pbox .btn { flex:1 1 auto; font-size:15px; padding-inline:12px }
+  .wt-visit .pbox .wt-starting { font-size:23px }
+  .wt-visit .titles .lab, .wt-visit .titles .pre { display:none }
+  .wt-visit .titles .trow { padding:0; margin:0 }
+  .hpc-actions .hpc-btn { padding-inline:10px }
+}
+@media (max-width:359px) {
+  #hcp-lead-iframe:not([hidden]) { min-height:800px }
+  .wt-costs a { grid-template-columns:5.4em 1fr auto; font-size:14px }
+  .wt-costs .wt-ranges { font-size:12px }
+  .wt-start p.wt-ranges strong { font-size:15px }
+  .dock .btn { padding-inline:8px; font-size:14px }
+  .dock .btn svg { display:none }
+}
+@media (min-width:1100px) {
+  .wt-contact .thumb { width:38%; max-width:560px }
+}
+@media (max-width:809.98px) {
+  .wt-visit .h2 { text-transform:none }
+  .wt-visit .pbox:last-child > div { order:-1; margin-top:0 !important }
+  .wt-visit .pbox:last-child h3 { display:none }
+  .wt-contact .sub { margin-top:8px }
+  .wt-costs .wt-ranges > span:only-child { white-space:normal }
+  .wt-form .fcard { gap:8px }
+}
+@media (max-width:374px) {
+  .hdr .logo { width:min(40vw,140px) }
+  .dream .hpc-hero h1 { font-size:clamp(30px,9vw,34px); line-height:1.05 }
+  .dream .hpc-hero .hpc-lead { font-size:16px; line-height:1.38 }
+  .dream .hpc-hero-price strong { font-size:clamp(26px,9vw,34px) }
+  .dream .hpc-hero-price span { line-height:1.4 }
+  .bc-wrap .bc-hero h1 { font-size:29px }
+  .bc-wrap .bc-hero p:not(.bc-hero-note) { font-size:16px; line-height:1.4 }
+  .wt-visit .pbox { padding:14px }
+  .wt-visit .pbox .btn { font-size:14px; padding-inline:8px }
+  .wt-visit .pbox .wt-starting { font-size:21px }
+  .wt-visit .pbox h3 { font-size:17px }
+  .wt-visit .h2 { font-size:28px }
+  .wt-visit .pricebox { margin-top:12px }
+  .wt-visit .pbox p { font-size:14px; line-height:1.36 }
+  .wt-start .wt-actions .btn { font-size:15px }
+  .wt-form .fcard { padding-block:12px }
+}
